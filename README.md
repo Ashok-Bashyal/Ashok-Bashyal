@@ -71,7 +71,6 @@ Welcome to my GitHub profile! I focus on **defensive security, IT infrastructure
 ---
 
 ## 🤝 Let’s Connect
-- 💼 GitHub: (https://github.com/Ashok-Bashyal)  
 - 🌐 LinkedIn: (https://www.linkedin.com/in/ashok-bashyal-46a870356/)  
 
 ---
