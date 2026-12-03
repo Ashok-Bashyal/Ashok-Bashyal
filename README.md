@@ -6,9 +6,7 @@
 ### Security Operations | Defensive Security | IT Infrastructure
 
 ![Security+](https://img.shields.io/badge/CompTIA-Security%2B-C82026?style=for-the-badge)
-![Cybersecurity](https://img.shields.io/badge/Focus-Cybersecurity-0078D4?style=for-the-badge)
-![Location](https://img.shields.io/badge/Location-North_Carolina-555555?style=for-the-badge)
-
+![Focus](https://img.shields.io/badge/Focus-Cybersecurity%20%26%20IT-0078D4?style=for-the-badge)
 </div>
 
 ## 👨‍💻 About Me
